@@ -1,6 +1,11 @@
 fastapi==0.110.0
 uvicorn[standard]==0.29.0
-torch==2.1.0
 transformers==4.36.2
 numpy==1.26.4
 pydantic==1.10.13
+
+# PyTorch con CPU (compatible con Render)
+torch==2.2.0+cpu
+torchvision==0.17.0+cpu
+torchaudio==2.2.0+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
